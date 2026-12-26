@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Acme 2.0</title>
+<style>
+  :root { --cream: #FAF7F2; }
+  body { background: #FAF7F2; font-family: 'Instrument Serif', serif; }
+  .hero-glow { position: absolute; filter: blur(120px); background: radial-gradient(#6366f1, transparent); }
+  .callout { border-left: 4px solid #6366f1; padding-left: 1rem; }
+  .live-dot { animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .4 } }
+  .dithered { background: url(noise.png); image-rendering: pixelated; }
+</style>
+</head>
+<body>
+<section class="relative">
+  <div class="absolute blur-3xl bg-indigo-500/30"></div>
+  <span class="rounded-full px-3 py-1 text-xs border">✨ Introducing Acme 2.0</span>
+  <h1>Build <em>faster</em> with quiet confidence</h1>
+  <p>Real results for real teams. Fast. Simple. Yours.</p>
+  <a href="#">Get started →</a>
+  <a href="#">Book a demo →</a>
+  <a href="#">See pricing →</a>
+  <p class="text-xs uppercase tracking-widest">Features</p>
+  <p class="text-xs uppercase tracking-widest">How it works</p>
+  <p class="text-xs uppercase tracking-widest">Pricing</p>
+  <p>Fast · Secure · Scalable</p>
+  <p>Docs · Blog · Careers</p>
+  <p>Terms · Privacy · Cookies</p>
+</section>
+
+<section>
+  <span class="h-2 w-2 rounded-full bg-green-500 animate-pulse"></span> All systems operational
+  <div class="grid grid-cols-3 gap-6">
+    <div class="rounded-2xl border shadow-lg p-6"><svg></svg><h3>One</h3><p>Text</p></div>
+    <div class="rounded-2xl border shadow-lg p-6"><svg></svg><h3>Two</h3><p>Text</p></div>
+    <div class="rounded-2xl border shadow-lg p-6"><svg></svg><h3>Three</h3><p>Text</p></div>
+    <div class="rounded-2xl border shadow-lg p-6">Four</div>
+    <div class="rounded-2xl border shadow-lg p-6">Five</div>
+    <div class="rounded-2xl border shadow-lg p-6">Six</div>
+  </div>
+  <div class="callout">Pro tip</div>
+  <span>01</span>
+  <span>02</span>
+  <span>03</span>
+</section>
+
+<section class="reveal" data-aos="fade-up">
+  <p>Trusted by 10,000+ teams. 99.9% uptime. 3x faster. Loved by Sarah Chen.</p>
+  <canvas class="dithered"></canvas>
+  <p>Empower your workflow and unlock the power of seamless collaboration.</p>
+  <div class="marquee-track animate-marquee">Trusted logos</div>
+  <div class="flex gap-1"><span class="bg-red-500"></span><span class="bg-yellow-500"></span><span class="bg-green-500"></span></div>
+  <NumberTicker value={10000} />
+</section>
+</body>
+</html>
